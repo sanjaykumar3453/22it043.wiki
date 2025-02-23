@@ -11,3 +11,7 @@
 
 ![image](https://github.com/user-attachments/assets/5da79bd0-379e-44c6-b5c4-4ceccad62f06)
 
+5.git push
+![image](https://github.com/user-attachments/assets/fd1247aa-ab3c-43e2-a7d0-ff191912083c)
+
+
