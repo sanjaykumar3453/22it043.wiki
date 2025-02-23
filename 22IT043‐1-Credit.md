@@ -1,0 +1,5 @@
+1.Git installation
+![image](https://github.com/user-attachments/assets/c535e3dc-c2fc-4ada-885f-a8b73b0e23ba)
+ 
+2.docker installation
+![image](https://github.com/user-attachments/assets/3db642da-5bb1-4672-8eb9-ab05fa1b7e6c)
