@@ -7,3 +7,7 @@
 3.Initiated Git
 ![image](https://github.com/user-attachments/assets/435b7824-77be-4619-ba67-eaeb5eb0383b)
 
+4.git configuration
+
+![image](https://github.com/user-attachments/assets/5da79bd0-379e-44c6-b5c4-4ceccad62f06)
+
