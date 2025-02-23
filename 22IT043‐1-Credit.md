@@ -3,3 +3,7 @@
  
 2.docker installation
 ![image](https://github.com/user-attachments/assets/3db642da-5bb1-4672-8eb9-ab05fa1b7e6c)
+
+3.Initiated Git
+![image](https://github.com/user-attachments/assets/435b7824-77be-4619-ba67-eaeb5eb0383b)
+
