@@ -52,4 +52,44 @@
 ![Screenshot 2025-03-01 124509](https://github.com/user-attachments/assets/24ea7165-6cda-4502-80d5-c7832bc1ba8c)
 
 20.pull the getting-started image
+![Screenshot 2025-03-01 134736](https://github.com/user-attachments/assets/fb14e7a8-4e09-40b3-a835-fabc55cdb91a)
+
+21.run the getting-started image
+![Screenshot 2025-03-01 134942](https://github.com/user-attachments/assets/11d6edc8-0d70-4c3b-bb0e-717693109b8a)
+
+22.run the image in background
+![Screenshot 2025-03-01 135056](https://github.com/user-attachments/assets/cb8d944c-ac0a-4585-9954-a6846bc68a63)
+
+23.status of container
+![Screenshot 2025-03-01 135146](https://github.com/user-attachments/assets/719fc085-1dec-4f0f-aa34-0c9964bb9346)
+
+24.running on port 80
+![Screenshot 2025-03-01 135310](https://github.com/user-attachments/assets/68f61285-ff84-4feb-8fd5-dac12396bf79)
+
+25.change the port
+![Screenshot 2025-03-01 135355](https://github.com/user-attachments/assets/e73fc47b-5334-4be8-91dc-20702d910ab9)
+
+26.website output
+![Screenshot 2025-03-01 123639](https://github.com/user-attachments/assets/ff016d95-7e57-418a-8023-f91ddd875032)
+
+27.docker login 
+![Screenshot 2025-03-01 141526](https://github.com/user-attachments/assets/8fa0dbd0-ad77-4636-af0f-e60ec2717279)
+
+28.docker logout
+![Screenshot 2025-03-01 152146](https://github.com/user-attachments/assets/388bf52c-ace2-4b43-9409-42571d5e5629)
+
+29.creating python file
+![Screenshot 2025-03-01 153902](https://github.com/user-attachments/assets/10de5648-0adc-41ae-858f-64b831af189a)
+
+30.running python file
+![Screenshot 2025-03-01 153431](https://github.com/user-attachments/assets/542a145c-d632-4002-a11d-63969d502abf)
+
+31.displaying output
+![Screenshot 2025-03-01 153628](https://github.com/user-attachments/assets/5ef7b674-5815-4d97-b0b6-50e6705e8779)
+
+32.getting details
+![Screenshot 2025-03-01 154110](https://github.com/user-attachments/assets/1a1270a2-8d85-49ed-b701-fa5b3b002434)
+
+
+
 
