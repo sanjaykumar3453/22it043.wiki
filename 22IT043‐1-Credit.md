@@ -25,5 +25,7 @@
 ![Screenshot 2025-03-01 115849](https://github.com/user-attachments/assets/e8630b7b-decb-4e2b-ba70-2d5ab5140362)
 
 11.display the file
+![Screenshot 2025-03-01 120147](https://github.com/user-attachments/assets/f8da1c40-c0cc-4fab-b080-16acd798bcbd)
 
+12.
 
