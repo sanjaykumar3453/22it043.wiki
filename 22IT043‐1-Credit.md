@@ -15,8 +15,11 @@
 
 ![image](https://github.com/user-attachments/assets/5da79bd0-379e-44c6-b5c4-4ceccad62f06)
 
-.git push output
+8.Added text file 
+![Screenshot 2025-02-23 143129](https://github.com/user-attachments/assets/62b1fdc9-504a-4f34-99ac-2f3ec3d926e2)
 
-![image](https://github.com/user-attachments/assets/fd1247aa-ab3c-43e2-a7d0-ff191912083c)
+9.git log
+![Screenshot 2025-03-01 115341](https://github.com/user-attachments/assets/6d1aec25-8b5d-41a1-8815-26d51187fb41)
+
 
 
